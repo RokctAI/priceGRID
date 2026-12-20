@@ -1,7 +1,7 @@
 # White Hot Dog Roll Single
 
 ## Price
-- **Current Price**: R2.99
+- **Current Price**: R2.69
 
 ## Description
 These freshly baked hotdog rolls are made with the finest ingredients and are of the highest quality ensuring a fresh and fluffy texture.

@@ -1,7 +1,7 @@
 # Medium Half Cabbage
 
 ## Price
-- **Current Price**: R10.00
+- **Current Price**: R9
 
 ## Description
 Whether you want to add crunch to salads or enhance flavours in dishes, this medium cabbage is a must-have for any cooking enthusiast. Versatile and compact, it has a mild and tender taste and is easy to handle and store, perfect for sauerkraut, coleslaw, and general cooking.

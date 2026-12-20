@@ -1,7 +1,7 @@
 # Crystal Valley Full Cream Milk 1L
 
 ## Price
-- **Current Price**: R13.99
+- **Current Price**: R0
 
 ## Description
 Crystal Valley Full Cream Milk is pasteurised and homogenised for a consistently smooth, creamy taste in every pour. Its rich texture blends seamlessly into tea and coffee, adds body to sauces and soups, and enhances baking.

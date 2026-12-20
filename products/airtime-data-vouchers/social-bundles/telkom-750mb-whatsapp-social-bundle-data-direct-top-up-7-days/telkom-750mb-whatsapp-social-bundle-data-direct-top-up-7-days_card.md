@@ -14,7 +14,7 @@ Whether you're keeping in touch with friends and family, managing your weekly da
 - **Barcode**: 6003678039949
 
 ## Images
-- images/telkom-750mb-whatsapp-social-bundle-data-direct-top-up-7-days_0.jpg
+- images/telkom-750mb-whatsapp-social-bundle-data-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-750mb-whatsapp-social-bundle-data-direct-top-up-7-days-10936492EA

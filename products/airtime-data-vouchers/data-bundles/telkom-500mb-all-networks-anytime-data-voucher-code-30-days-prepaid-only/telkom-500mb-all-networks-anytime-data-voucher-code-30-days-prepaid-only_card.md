@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6009706686208
 
 ## Images
-- images/telkom-500mb-all-networks-anytime-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/telkom-500mb-all-networks-anytime-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-500mb-all-networks-anytime-data-voucher-code-30-days-prepaid-only-10736268EA

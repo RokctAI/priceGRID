@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6001224986174
 
 ## Images
-- images/mtn-unlimited-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only_0.jpg
+- images/mtn-unlimited-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-unlimited-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only-10929233EA

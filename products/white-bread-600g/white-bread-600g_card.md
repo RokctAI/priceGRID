@@ -1,7 +1,7 @@
 # White Bread 600g
 
 ## Price
-- **Current Price**: R12.99
+- **Current Price**: R0
 
 ## Description
 Enjoy its versatility and dependable taste, whether for a classic grilled cheese or a hearty club sandwich. It offers soft, thick slices perfect for sandwiches, toast, and more. Plus, its tender texture and consistent quality make it a household staple. Ideal for various meals, the loaf provides ample servings for family use.

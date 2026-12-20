@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6001224340273
 
 ## Images
-- images/telkom-5gb5gb-all-networks-data-direct-top-up-30-days_0.jpg
+- images/telkom-5gb5gb-all-networks-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-5gb-5gb-all-networks-data-direct-top-up-30-days-10776501EA

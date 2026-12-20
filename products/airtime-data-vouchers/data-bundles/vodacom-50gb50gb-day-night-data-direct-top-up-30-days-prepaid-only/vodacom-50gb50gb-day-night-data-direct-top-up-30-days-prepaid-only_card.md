@@ -28,7 +28,7 @@ For prepaid customers only
 - **Barcode**: 6003678318815
 
 ## Images
-- images/vodacom-50gb50gb-day-night-data-direct-top-up-30-days-prepaid-only_0.jpg
+- images/vodacom-50gb50gb-day-night-data-direct-top-up-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-50gb-50gb-day-night-data-direct-top-up-30-days-prepaid-only-10973613EA

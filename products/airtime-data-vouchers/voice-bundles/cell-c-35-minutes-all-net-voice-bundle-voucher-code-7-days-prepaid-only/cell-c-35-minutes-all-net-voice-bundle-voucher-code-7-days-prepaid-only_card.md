@@ -20,7 +20,7 @@ Ideal for staying connected with clear, reliable voice calls.
 - **Barcode**: 6009544411642
 
 ## Images
-- images/cell-c-35-minutes-all-net-voice-bundle-voucher-code-7-days-prepaid-only_0.jpg
+- images/cell-c-35-minutes-all-net-voice-bundle-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-35-minutes-all-net-voice-bundle-voucher-code-7-days-prepaid-only-10972448EA

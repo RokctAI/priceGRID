@@ -12,7 +12,7 @@ Stay connected with our direct top up prepaid voice vouchers. This product allow
 - **Barcode**: 6003678288798
 
 ## Images
-- images/cell-c-30-minutes-all-net-voice-bundle-direct-top-up-30-days_0.jpg
+- images/cell-c-30-minutes-all-net-voice-bundle-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-30-minutes-all-net-voice-bundle-direct-top-up-30-days-10970915EA

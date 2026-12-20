@@ -16,7 +16,7 @@ Enjoy a seamless redemption experience and instant connectivity. All airtime is 
 - **Barcode**: 6003678192989
 
 ## Images
-- images/mtn-r20-airtime-voucher-code_0.jpg
+- images/mtn-r20-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-r20-airtime-voucher-code-10962847EA

@@ -20,7 +20,7 @@ Ideal for streaming videos and catching up on content on YouTube.
 - **Barcode**: 6009544415367
 
 ## Images
-- images/cell-c-25gb-youtube-social-bundle-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-25gb-youtube-social-bundle-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-2-5gb-youtube-social-bundle-data-voucher-code-30-days-prepaid-only-10974461EA

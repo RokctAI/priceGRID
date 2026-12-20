@@ -12,7 +12,7 @@ Stay connected with our direct top up prepaid data vouchers. This product allows
 - **Barcode**: 6003678320252
 
 ## Images
-- images/vodacom-1gb-tiktok-social-data-bundle-direct-top-up-30-days_0.jpg
+- images/vodacom-1gb-tiktok-social-data-bundle-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-1gb-tiktok-social-data-bundle-direct-top-up-30-days-10974421EA

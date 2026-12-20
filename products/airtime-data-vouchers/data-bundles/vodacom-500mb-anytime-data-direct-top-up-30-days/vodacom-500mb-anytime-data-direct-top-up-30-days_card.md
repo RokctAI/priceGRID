@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678039710
 
 ## Images
-- images/vodacom-500mb-anytime-data-direct-top-up-30-days_0.jpg
+- images/vodacom-500mb-anytime-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-500mb-anytime-data-direct-top-up-30-days-10936463EA

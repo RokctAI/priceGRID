@@ -28,7 +28,7 @@ For prepaid customers only
 - **Barcode**: 6003678305136
 
 ## Images
-- images/telkom-10gb10gb-day-night-lte-data-direct-top-up-30-days-prepaid-only_0.jpg
+- images/telkom-10gb10gb-day-night-lte-data-direct-top-up-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-10gb-10gb-day-night-lte-data-direct-top-up-30-days-prepaid-only-10971895EA

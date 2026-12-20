@@ -16,7 +16,7 @@ Enjoy instant delivery straight to your device and seamless connectivity wheneve
 - **Barcode**: 6003678181297
 
 ## Images
-- images/mtn-r10-airtime-direct-top-up_0.jpg
+- images/mtn-r10-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-r10-airtime-direct-top-up-10962275EA

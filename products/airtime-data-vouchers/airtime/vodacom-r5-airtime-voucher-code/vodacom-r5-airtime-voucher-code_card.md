@@ -16,7 +16,7 @@ Enjoy a seamless redemption process and instant connectivity. All airtime is val
 - **Barcode**: 6003678191777
 
 ## Images
-- images/vodacom-r5-airtime-voucher-code_0.jpg
+- images/vodacom-r5-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r5-airtime-voucher-code-10962836EA

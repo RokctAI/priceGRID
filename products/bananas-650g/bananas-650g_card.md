@@ -1,7 +1,7 @@
 # Bananas 650g
 
 ## Price
-- **Current Price**: R19.99
+- **Current Price**: R22.99
 
 ## Description
 Elevate your day with these Bananas 650g, which sit comfortably in your palm and energise your most ambitious pursuits. These golden treasures provide a powerful, nutrient-dense boost that not only satisfies your hunger but also fuels a vibrant, high-energy lifestyle.

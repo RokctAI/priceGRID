@@ -1,7 +1,7 @@
 # SASKO Cake Wheat Flour Bag 2.5kg
 
 ## Price
-- **Current Price**: R41.99
+- **Current Price**: R45.99
 
 ## Description
 Let the utensils fly and cakes bake with this big bag of South Africa's favourite cake wheat flour.

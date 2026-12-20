@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6009544411482
 
 ## Images
-- images/cell-c-1gb-anytime-data-voucher-code-1-day-prepaid-only_0.jpg
+- images/cell-c-1gb-anytime-data-voucher-code-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-anytime-data-voucher-code-1-day-prepaid-only-10794651EA

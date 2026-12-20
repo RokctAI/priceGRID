@@ -20,7 +20,7 @@ Ideal for chatting, staying connected on WhatsApp, and making voice calls.
 - **Barcode**: 6003678226561
 
 ## Images
-- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-voucher-code-1-day-prepaid-only_0.jpg
+- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-voucher-code-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-whatsapp-10-minutes-voice-bundle-voucher-code-1-day-prepaid-only-10967777EA

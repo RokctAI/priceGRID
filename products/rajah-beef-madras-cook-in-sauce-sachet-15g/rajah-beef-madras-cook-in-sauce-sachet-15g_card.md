@@ -1,7 +1,7 @@
 # Rajah Beef Madras Cook-In-Sauce Sachet 15g
 
 ## Price
-- **Current Price**: R10.99
+- **Current Price**: R0
 
 ## Description
 Craft a vibrant beef madras feast for four with this authentic Rajah spice blend. Effortlessly create a trendy, flavour-rich Indian curry that delights family and friends.

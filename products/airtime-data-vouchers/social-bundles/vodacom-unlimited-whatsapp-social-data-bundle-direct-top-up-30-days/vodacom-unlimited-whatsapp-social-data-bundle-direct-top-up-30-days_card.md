@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6001224983036
 
 ## Images
-- images/vodacom-unlimited-whatsapp-social-data-bundle-direct-top-up-30-days_0.jpg
+- images/vodacom-unlimited-whatsapp-social-data-bundle-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-unlimited-whatsapp-social-data-bundle-direct-top-up-30-days-10889616EA

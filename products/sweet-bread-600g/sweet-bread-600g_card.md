@@ -1,7 +1,7 @@
 # Sweet Bread 600g
 
 ## Price
-- **Current Price**: R12.99
+- **Current Price**: R0
 
 ## Description
 This freshly baked bread features a crispy golden crust and a soft, airy interior. Perfect for toasting, sandwiches, or topping with your favourites, it offers versatility and a delightful taste.

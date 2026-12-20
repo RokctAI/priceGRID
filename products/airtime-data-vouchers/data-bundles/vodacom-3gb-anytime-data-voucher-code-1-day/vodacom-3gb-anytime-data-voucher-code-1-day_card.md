@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers, offering a fast and 
 - **Barcode**: 6006986011621
 
 ## Images
-- images/vodacom-3gb-anytime-data-voucher-code-1-day_0.jpg
+- images/vodacom-3gb-anytime-data-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-3gb-anytime-data-voucher-code-1-day-10954853EA

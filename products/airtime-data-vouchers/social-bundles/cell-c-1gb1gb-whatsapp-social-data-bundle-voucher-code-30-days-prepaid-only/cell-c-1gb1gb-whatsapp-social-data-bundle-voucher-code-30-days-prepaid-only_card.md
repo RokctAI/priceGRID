@@ -1,8 +1,7 @@
 # Cell C 1GB+1GB WhatsApp Social Data Bundle Voucher Code (30 Days) - Prepaid Only
 
 ## Price
-- **Current Price**: R25
-- **On Promotion**: yes
+- **Current Price**: R29
 
 ## Description
 Get 1GB+1GB WhatsApp Social Data Bundle valid for 30 days on Cell C prepaid.
@@ -21,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6009544414483
 
 ## Images
-- images/cell-c-1gb1gb-whatsapp-social-data-bundle-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-1gb1gb-whatsapp-social-data-bundle-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-1gb-whatsapp-social-data-bundle-voucher-code-30-days-prepaid-only-10915276EA

@@ -24,7 +24,7 @@ Secure digital purchase
 - **Barcode**: 6003678317580
 
 ## Images
-- images/vodacom-5gb5gb-day-night-data-direct-top-up-30-days-prepaid-only_0.jpg
+- images/vodacom-5gb5gb-day-night-data-direct-top-up-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-5gb-5gb-day-night-data-direct-top-up-30-days-prepaid-only-10973600EA

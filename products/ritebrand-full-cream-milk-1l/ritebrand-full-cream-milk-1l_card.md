@@ -1,7 +1,7 @@
 # Ritebrand Full Cream Milk 1L
 
 ## Price
-- **Current Price**: R16.99
+- **Current Price**: R18.99
 
 ## Description
 Enjoy the rich, creamy texture of Ritebrand Full Cream Milk. This delicious long-life UHT process milk has undergone a high-temperature process to preserve its taste until it is open.

@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6006986010754
 
 ## Images
-- images/vodacom-20gb20gb-day-night-data-voucher-code-30-days_0.jpg
+- images/vodacom-20gb20gb-day-night-data-voucher-code-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-20gb-20gb-day-night-data-voucher-code-30-days-10973026EA

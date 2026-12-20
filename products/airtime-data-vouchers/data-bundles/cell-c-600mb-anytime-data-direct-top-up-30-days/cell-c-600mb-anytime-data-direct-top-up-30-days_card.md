@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678039222
 
 ## Images
-- images/cell-c-600mb-anytime-data-direct-top-up-30-days_0.jpg
+- images/cell-c-600mb-anytime-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-600mb-anytime-data-direct-top-up-30-days-10936439EA

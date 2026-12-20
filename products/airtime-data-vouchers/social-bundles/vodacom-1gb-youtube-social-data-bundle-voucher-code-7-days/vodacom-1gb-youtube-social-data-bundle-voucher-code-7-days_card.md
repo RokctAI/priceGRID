@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers. This product allows 
 - **Barcode**: 6006986011539
 
 ## Images
-- images/vodacom-1gb-youtube-social-data-bundle-voucher-code-7-days_0.jpg
+- images/vodacom-1gb-youtube-social-data-bundle-voucher-code-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-1gb-youtube-social-data-bundle-voucher-code-7-days-10945202EA

@@ -16,7 +16,7 @@ Enjoy instant connectivity with no hidden fees or additional charges associated 
 - **Barcode**: 6003678304634
 
 ## Images
-- images/cell-c-150mb-data-direct-top-up-1-days_0.jpg
+- images/cell-c-150mb-data-direct-top-up-1-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-150mb-data-direct-top-up-1-days-10970958EA

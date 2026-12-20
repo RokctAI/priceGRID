@@ -16,7 +16,7 @@ Enjoy seamless connectivity with instant delivery straight to your device. All a
 - **Barcode**: 6003678189644
 
 ## Images
-- images/cell-c-r50-airtime-direct-top-up_0.jpg
+- images/cell-c-r50-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r50-airtime-direct-top-up-10962320EA

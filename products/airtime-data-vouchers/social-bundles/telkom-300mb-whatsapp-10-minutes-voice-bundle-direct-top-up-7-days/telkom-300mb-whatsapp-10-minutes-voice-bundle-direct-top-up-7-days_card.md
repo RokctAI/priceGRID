@@ -26,7 +26,7 @@ For prepaid customers only
 - **Barcode**: 6003678292450
 
 ## Images
-- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-direct-top-up-7-days_0.jpg
+- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-whatsapp-10-minutes-voice-bundle-direct-top-up-7-days-10971918EA

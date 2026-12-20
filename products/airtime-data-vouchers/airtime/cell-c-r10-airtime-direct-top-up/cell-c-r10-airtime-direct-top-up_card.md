@@ -12,7 +12,7 @@ The Cell C R10 Airtime Direct Top-Up provides a quick, secure and hassle-free wa
 - **Barcode**: 6003678189613
 
 ## Images
-- images/cell-c-r10-airtime-direct-top-up_0.jpg
+- images/cell-c-r10-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r10-airtime-direct-top-up-10962295EA

@@ -12,7 +12,7 @@ Stay connected with Voucher Code prepaid data vouchers, offering a fast and secu
 - **Barcode**: 6001224719086
 
 ## Images
-- images/mtn-1gb-whatsapp-social-data-bundle-voucher-code-20-days_0.jpg
+- images/mtn-1gb-whatsapp-social-data-bundle-voucher-code-20-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-1gb-whatsapp-social-data-bundle-voucher-code-20-days-10724718EA

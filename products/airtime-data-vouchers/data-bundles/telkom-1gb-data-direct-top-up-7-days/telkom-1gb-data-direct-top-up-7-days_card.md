@@ -14,7 +14,7 @@ Perfect for short-term data needs, managing your budget or gifting data to frien
 - **Barcode**: 6003678039918
 
 ## Images
-- images/telkom-1gb-data-direct-top-up-7-days_0.jpg
+- images/telkom-1gb-data-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-1gb-data-direct-top-up-7-days-10936489EA

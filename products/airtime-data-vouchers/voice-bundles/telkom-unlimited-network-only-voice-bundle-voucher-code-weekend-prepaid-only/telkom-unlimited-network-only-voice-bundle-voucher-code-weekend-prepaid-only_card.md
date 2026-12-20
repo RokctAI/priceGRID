@@ -20,7 +20,7 @@ Ideal for making calls and staying connected over the weekend.
 - **Barcode**: 6003678227117
 
 ## Images
-- images/telkom-unlimited-network-only-voice-bundle-voucher-code-weekend-prepaid-only_0.jpg
+- images/telkom-unlimited-network-only-voice-bundle-voucher-code-weekend-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-unlimited-network-only-voice-bundle-voucher-code-weekend-prepaid-only-10967781EA

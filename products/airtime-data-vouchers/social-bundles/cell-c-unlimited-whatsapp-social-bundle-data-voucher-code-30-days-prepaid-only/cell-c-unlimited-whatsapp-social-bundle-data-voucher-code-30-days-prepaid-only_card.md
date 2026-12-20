@@ -20,7 +20,7 @@ Ideal for chatting, sending voice notes, and staying connected on WhatsApp.
 - **Barcode**: 6009544405276
 
 ## Images
-- images/cell-c-unlimited-whatsapp-social-bundle-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-unlimited-whatsapp-social-bundle-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-unlimited-whatsapp-social-bundle-data-voucher-code-30-days-prepaid-only-10697020EA

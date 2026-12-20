@@ -1,7 +1,7 @@
 # Lucky Star Pilchards in Tomato Sauce 400g
 
 ## Price
-- **Current Price**: R29.99
+- **Current Price**: R34.99
 
 ## Description
 Add ocean-fresh flavour to your pasta bake with Lucky Star Pilchards in Tomato Sauce. It makes a delicious sandwich filler and is perfect for adding to salads, pasta bakes, and more.

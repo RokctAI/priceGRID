@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678039932
 
 ## Images
-- images/telkom-300mb-whatsapp-social-data-bundle-direct-top-up-7-days_0.jpg
+- images/telkom-300mb-whatsapp-social-data-bundle-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-whatsapp-social-data-bundle-direct-top-up-7-days-10936491EA

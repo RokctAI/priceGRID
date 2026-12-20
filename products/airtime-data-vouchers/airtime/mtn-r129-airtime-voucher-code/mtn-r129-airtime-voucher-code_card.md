@@ -20,7 +20,7 @@ Ideal for calls, SMS, and data purchases.
 - **Barcode**: 6003678193030
 
 ## Images
-- images/mtn-r129-airtime-voucher-code_0.jpg
+- images/mtn-r129-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-r129-airtime-voucher-code-10962852EA

@@ -24,7 +24,7 @@ Perfect for calls, SMS, and data purchases on prepaid Telkom SIM cards.
 - **Barcode**: 6003678305310
 
 ## Images
-- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-data-direct-top-up-1-day_0.jpg
+- images/telkom-300mb-whatsapp-10-minutes-voice-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-whatsapp-10-minutes-voice-bundle-data-direct-top-up-1-day-10971913EA

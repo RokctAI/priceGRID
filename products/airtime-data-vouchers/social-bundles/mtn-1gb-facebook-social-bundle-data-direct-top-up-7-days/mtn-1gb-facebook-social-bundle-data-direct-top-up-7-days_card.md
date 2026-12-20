@@ -12,7 +12,7 @@ The MTN 1GB Facebook Social Bundle Data Direct Top-Up (7 Day) provides a quick, 
 - **Barcode**: 6003678305037
 
 ## Images
-- images/mtn-1gb-facebook-social-bundle-data-direct-top-up-7-days_0.jpg
+- images/mtn-1gb-facebook-social-bundle-data-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-1gb-facebook-social-bundle-data-direct-top-up-7-days-10971874EA

@@ -24,7 +24,7 @@ Secure digital purchase
 - **Barcode**: 6003678292443
 
 ## Images
-- images/telkom-unlimited-whatsapp-10-minutes-voice-bundle-direct-top-up-1-day_0.jpg
+- images/telkom-unlimited-whatsapp-10-minutes-voice-bundle-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-unlimited-whatsapp-10-minutes-voice-bundle-direct-top-up-1-day-10971917EA

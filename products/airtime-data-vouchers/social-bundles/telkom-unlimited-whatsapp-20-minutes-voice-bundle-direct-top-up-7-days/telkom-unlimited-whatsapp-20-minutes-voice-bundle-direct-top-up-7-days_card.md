@@ -24,7 +24,7 @@ Secure digital purchase
 - **Barcode**: 6003678292474
 
 ## Images
-- images/telkom-unlimited-whatsapp-20-minutes-voice-bundle-direct-top-up-7-days_0.jpg
+- images/telkom-unlimited-whatsapp-20-minutes-voice-bundle-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-unlimited-whatsapp-20-minutes-voice-bundle-direct-top-up-7-days-10971922EA

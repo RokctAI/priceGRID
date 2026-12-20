@@ -24,7 +24,7 @@ Secure digital purchase
 - **Barcode**: 6003678280235
 
 ## Images
-- images/cell-c-r70-airtime-direct-top-up_0.jpg
+- images/cell-c-r70-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r70-airtime-direct-top-up-10969647EA

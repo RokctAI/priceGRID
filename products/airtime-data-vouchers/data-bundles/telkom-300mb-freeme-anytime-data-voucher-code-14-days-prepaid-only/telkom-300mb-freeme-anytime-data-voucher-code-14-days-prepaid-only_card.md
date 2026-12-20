@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6009706687113
 
 ## Images
-- images/telkom-300mb-freeme-anytime-data-voucher-code-14-days-prepaid-only_0.jpg
+- images/telkom-300mb-freeme-anytime-data-voucher-code-14-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-freeme-anytime-data-voucher-code-14-days-prepaid-only-10812922EA

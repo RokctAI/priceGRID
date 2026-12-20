@@ -1,8 +1,7 @@
 # Ritebrand Mayonnaise 750g
 
 ## Price
-- **Current Price**: R29.99 (WITH CARD)
-- **Was**: R38.99
+- **Current Price**: R38.99
 
 ## Description
 Elevate every meal with Ritebrand's rich, luxurious mayonnaise. This beautifully thick and creamy 750g jar brings unparalleled flavour to sandwiches, salads, and your favorite braai dishes, effortlessly enhancing every bite.

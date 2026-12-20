@@ -1,7 +1,7 @@
 # County Fair Fresh Chicken 5 Piece Braaipack Per kg
 
 ## Price
-- **Current Price**: R59.99
+- **Current Price**: R0
 
 ## Description
 Great South African chicken everyday!

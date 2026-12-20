@@ -12,7 +12,7 @@ The Cell C R10 Airtime Voucher Pin on Receipt provides a quick, secure and flexi
 - **Barcode**: 6003678193078
 
 ## Images
-- images/cell-c-r10-airtime-voucher-code_0.jpg
+- images/cell-c-r10-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r10-airtime-voucher-code-10962856EA

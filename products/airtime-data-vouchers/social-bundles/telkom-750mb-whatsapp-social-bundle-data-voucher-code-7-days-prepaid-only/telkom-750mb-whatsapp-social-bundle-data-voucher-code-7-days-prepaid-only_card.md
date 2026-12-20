@@ -20,7 +20,7 @@ Ideal for chatting, sending voice notes, and staying connected on WhatsApp.
 - **Barcode**: 6009706686918
 
 ## Images
-- images/telkom-750mb-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only_0.jpg
+- images/telkom-750mb-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-750mb-whatsapp-social-bundle-data-voucher-code-7-days-prepaid-only-10814425EA

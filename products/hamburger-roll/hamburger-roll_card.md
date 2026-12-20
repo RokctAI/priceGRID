@@ -1,7 +1,7 @@
 # Hamburger Roll
 
 ## Price
-- **Current Price**: R2.99
+- **Current Price**: R2.69
 
 ## Description
 Elevate your burger experience with our single, freshly baked white hamburger roll. Crafted with the finest ingredients, it has a fluffy texture that perfectly cradles any patty, ensuring every bite is pure indulgence.

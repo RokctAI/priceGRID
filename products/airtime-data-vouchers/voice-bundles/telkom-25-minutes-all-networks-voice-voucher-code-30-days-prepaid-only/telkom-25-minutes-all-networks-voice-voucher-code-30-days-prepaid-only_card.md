@@ -20,7 +20,7 @@ Ideal for staying connected with clear, reliable voice calls.
 - **Barcode**: 6001224497519
 
 ## Images
-- images/telkom-25-minutes-all-networks-voice-voucher-code-30-days-prepaid-only_0.jpg
+- images/telkom-25-minutes-all-networks-voice-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-25-minutes-all-networks-voice-voucher-code-30-days-prepaid-only-10808021EA

@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers. This product allows 
 - **Barcode**: 6001224114300
 
 ## Images
-- images/mtn-100mb-anytime-data-voucher-code-1-day_0.jpg
+- images/mtn-100mb-anytime-data-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-100mb-anytime-data-voucher-code-1-day-10751250EA

@@ -20,7 +20,7 @@ Ideal for chatting, sending voice notes, and staying connected on WhatsApp.
 - **Barcode**: 6009706686888
 
 ## Images
-- images/telkom-300mb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only_0.jpg
+- images/telkom-300mb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only-10814423EA

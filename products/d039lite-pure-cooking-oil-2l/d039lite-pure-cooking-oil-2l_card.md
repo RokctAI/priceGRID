@@ -1,7 +1,7 @@
 # D&#039;Lite Pure Cooking Oil 2L
 
 ## Price
-- **Current Price**: R69.99
+- **Current Price**: R79.99
 
 ## Description
 D'Lite Pure Cooking Oil is a versatile, high-quality oil ideal for cooking, baking, frying and salads. Its light texture and neutral flavour enhance dishes without overpowering them, making it perfect for various culinary applications.

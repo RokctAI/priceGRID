@@ -12,7 +12,7 @@ Stay connected with Voucher Code prepaid airtime vouchers, offering a fast and s
 - **Barcode**: 6003678284301
 
 ## Images
-- images/mtn-60-minutes-all-net-voice-bundle-voucher-code-1-day_0.jpg
+- images/mtn-60-minutes-all-net-voice-bundle-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-60-minutes-all-net-voice-bundle-voucher-code-1-day-10969842EA

@@ -16,7 +16,7 @@ Enjoy effortless connectivity with instant delivery. All airtime is valid for th
 - **Barcode**: 6003678280211
 
 ## Images
-- images/mtn-r100-airtime-voucher-direct-top-up_0.jpg
+- images/mtn-r100-airtime-voucher-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-r100-airtime-voucher-direct-top-up-10969645EA

@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678040327
 
 ## Images
-- images/mtn-120mb-anytime-data-direct-top-up-30-days_0.jpg
+- images/mtn-120mb-anytime-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-120mb-anytime-data-direct-top-up-30-days-10936552EA

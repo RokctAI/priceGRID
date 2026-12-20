@@ -16,7 +16,7 @@ Enjoy uninterrupted connectivity with instant delivery. All data is valid for th
 - **Barcode**: 6003678305235
 
 ## Images
-- images/telkom-600mb-tik-tok-social-bundle-data-direct-top-up-7-days_0.jpg
+- images/telkom-600mb-tik-tok-social-bundle-data-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-600mb-tik-tok-social-bundle-data-direct-top-up-7-days-10971905EA

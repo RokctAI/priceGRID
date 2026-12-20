@@ -1,7 +1,7 @@
 # Anchor Instant Yeast 10g
 
 ## Price
-- **Current Price**: R5.99
+- **Current Price**: R6.99
 
 ## Description
 Rise to perfection every time with Anchor Instant Yeast - your secret ingredient for bakery-quality results at home. This instant yeast is perfect for bread, rolls, and pastries.

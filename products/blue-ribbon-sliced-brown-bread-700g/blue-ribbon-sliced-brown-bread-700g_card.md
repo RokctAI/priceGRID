@@ -1,7 +1,7 @@
 # Blue Ribbon Sliced Brown Bread 700g
 
 ## Price
-- **Current Price**: R16.99
+- **Current Price**: R0
 
 ## Description
 With practicality and deliciousness in every slice, Blue Ribbon's brown bread is an excellent choice for any meal. A source of vitamin D and fibre, it offers a satisfying texture and taste. Ideal for toast, sandwiches, or as a meal side, this pre-sliced loaf ensures convenience and ease.

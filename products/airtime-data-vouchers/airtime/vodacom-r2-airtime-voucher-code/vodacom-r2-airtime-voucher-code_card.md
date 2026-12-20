@@ -16,7 +16,7 @@ Enjoy an easy and seamless top-up experience. All airtime is valid for the stand
 - **Barcode**: 6003678191760
 
 ## Images
-- images/vodacom-r2-airtime-voucher-code_0.jpg
+- images/vodacom-r2-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r2-airtime-voucher-code-10962835EA

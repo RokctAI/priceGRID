@@ -1,7 +1,7 @@
 # Ritebrand Long Life Full Cream Milk 6 x 1L
 
 ## Price
-- **Current Price**: R97.99
+- **Current Price**: R104.99
 
 ## Description
 Ritebrand Long Life Full Cream Milk delivers a rich, creamy texture ideal for enhancing recipes, from beverages to desserts. Its sealed freshness ensures quality, while the extended shelf life reduces waste and shopping trips.

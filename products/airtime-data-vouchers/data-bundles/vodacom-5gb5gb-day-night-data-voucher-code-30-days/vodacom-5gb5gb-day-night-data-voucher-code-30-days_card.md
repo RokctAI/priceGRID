@@ -1,8 +1,7 @@
 # Vodacom 5GB+5GB Day & Night Data Voucher Code (30 Days)
 
 ## Price
-- **Current Price**: R95
-- **On Promotion**: yes
+- **Current Price**: R99
 
 ## Description
 Get 5GB+5GB Day & Night Data valid for 30 days on Vodacom prepaid.
@@ -21,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6006986010532
 
 ## Images
-- images/vodacom-5gb5gb-day-night-data-voucher-code-30-days_0.jpg
+- images/vodacom-5gb5gb-day-night-data-voucher-code-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-5gb-5gb-day-night-data-voucher-code-30-days-10900288EA

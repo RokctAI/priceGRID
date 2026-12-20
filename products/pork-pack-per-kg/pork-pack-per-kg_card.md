@@ -1,7 +1,7 @@
 # Pork Pack Per kg
 
 ## Price
-- **Current Price**: R82.99
+- **Current Price**: R69.99
 
 ## Description
 Craft memorable family meals effortlessly with our versatile Pork Pack. Featuring a selection of premium, pre-sliced cuts, this convenient offering ensures delicious, tender pork dishes every time, making your cooking easier.

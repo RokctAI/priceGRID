@@ -1,8 +1,7 @@
 # Selati Golden Brown Sugar 2kg
 
 ## Price
-- **Current Price**: R44.99 (WITH CARD)
-- **Was**: R59.99
+- **Current Price**: R59.99
 
 ## Description
 Rise like the golden sun of the morning with this sweet, caramel like bag of unrefined, golden brown sugar.

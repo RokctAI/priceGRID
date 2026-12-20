@@ -1,7 +1,7 @@
 # English Cucumber 1s
 
 ## Price
-- **Current Price**: R19.99
+- **Current Price**: R14.99
 
 ## Description
 Experience unparalleled refreshment with our English Cucumber 1s, a true delight for your taste buds. Each bite offers a crisp, invigorating escape, making this cucumber an essential centrepiece for anyone seeking a balanced, vibrant lifestyle.

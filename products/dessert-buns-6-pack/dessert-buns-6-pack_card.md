@@ -1,7 +1,7 @@
 # Dessert Buns 6 Pack
 
 ## Price
-- **Current Price**: R22.99
+- **Current Price**: R17.99
 
 ## Description
 Our bakery offers bread, rolls, French loaves and so much more, these fresh bakes are made with the finest ingredients and are of the highest qaulity.

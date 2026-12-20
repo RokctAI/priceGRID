@@ -1,7 +1,7 @@
 # Crystal Valley Full Cream Long Life Milk 1L
 
 ## Price
-- **Current Price**: R16.89
+- **Current Price**: R21.99
 
 ## Description
 Ensure you always have milk readily available by keeping this 1L carton of long-life milk in your cupboard. This full-cream milk has been UHT process treated to extend its shelf life and preserve its taste.

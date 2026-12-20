@@ -16,7 +16,7 @@ Enjoy seamless connectivity with instant delivery directly to your device. All d
 - **Barcode**: 6003678040013
 
 ## Images
-- images/telkom-300mb-freeme-data-direct-top-up-14-days_0.jpg
+- images/telkom-300mb-freeme-data-direct-top-up-14-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-freeme-data-direct-top-up-14-days-10936513EA

@@ -26,7 +26,7 @@ For prepaid customers only
 - **Barcode**: 6003678040631
 
 ## Images
-- images/mtn-7gb-everydaygig-bundle-data-direct-top-up-7-days-prepaid-only_0.jpg
+- images/mtn-7gb-everydaygig-bundle-data-direct-top-up-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-7gb-everydaygig-bundle-data-direct-top-up-7-days-prepaid-only-10936587EA

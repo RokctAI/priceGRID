@@ -22,7 +22,7 @@ By purchasing or using this voucher, you, or your parent or guardian, agree to t
 - **Barcode**: 6003678242950
 
 ## Images
-- images/roblox-r250-digital-voucher-code-south-africa_0.jpg
+- images/roblox-r250-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/roblox-r250-digital-voucher-code-south-africa-10968854EA

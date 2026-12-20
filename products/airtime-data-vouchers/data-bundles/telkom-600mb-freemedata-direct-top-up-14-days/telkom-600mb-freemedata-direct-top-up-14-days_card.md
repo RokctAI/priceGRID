@@ -16,7 +16,7 @@ Enjoy seamless connectivity with instant delivery straight to your device. All d
 - **Barcode**: 6003678040020
 
 ## Images
-- images/telkom-600mb-freemedata-direct-top-up-14-days_0.jpg
+- images/telkom-600mb-freemedata-direct-top-up-14-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-600mb-freemedata-direct-top-up-14-days-10936514EA

@@ -18,7 +18,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6006986011614
 
 ## Images
-- images/vodacom-500mb-anytime-data-voucher-code-1-day_0.jpg
+- images/vodacom-500mb-anytime-data-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-500mb-anytime-data-voucher-code-1-day-10954851EA

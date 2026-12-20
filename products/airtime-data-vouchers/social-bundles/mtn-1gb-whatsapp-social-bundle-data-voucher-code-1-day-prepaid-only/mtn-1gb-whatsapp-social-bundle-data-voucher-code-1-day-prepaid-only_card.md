@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6001224629033
 
 ## Images
-- images/mtn-1gb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only_0.jpg
+- images/mtn-1gb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-1gb-whatsapp-social-bundle-data-voucher-code-1-day-prepaid-only-10909578EA

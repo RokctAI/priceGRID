@@ -12,7 +12,7 @@ The Telkom 500MB+500MB Data Direct Top-up (30 Days) provides a simple, secure an
 - **Barcode**: 6003678040037
 
 ## Images
-- images/telkom-500mb500mb-data-direct-top-up-30-days_0.jpg
+- images/telkom-500mb500mb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-500mb-500mb-data-direct-top-up-30-days-10936461EA

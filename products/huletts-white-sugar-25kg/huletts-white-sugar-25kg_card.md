@@ -1,8 +1,7 @@
 # Huletts White Sugar 2.5kg
 
 ## Price
-- **Current Price**: R59.99 (WITH CARD)
-- **Was**: R64.99
+- **Current Price**: R74.99
 
 ## Description
 Huletts sugar has small granules that dissolve quickly and easily, giving you instant sweetness and no wastage.

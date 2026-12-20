@@ -20,7 +20,7 @@ Ideal for home internet, streaming, and staying connected with voice calls.
 - **Barcode**: 6009544410799
 
 ## Images
-- images/cell-c-10gb-30-minutes-homeconnecta-anytime-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-10gb-30-minutes-homeconnecta-anytime-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-10gb-30-minutes-homeconnecta-anytime-data-voucher-code-30-days-prepaid-only-10777155EA

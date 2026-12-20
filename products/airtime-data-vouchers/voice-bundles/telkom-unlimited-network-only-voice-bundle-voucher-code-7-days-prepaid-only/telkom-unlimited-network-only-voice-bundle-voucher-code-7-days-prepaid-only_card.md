@@ -20,7 +20,7 @@ Ideal for staying connected with clear, reliable voice calls.
 - **Barcode**: 6003678227070
 
 ## Images
-- images/telkom-unlimited-network-only-voice-bundle-voucher-code-7-days-prepaid-only_0.jpg
+- images/telkom-unlimited-network-only-voice-bundle-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-unlimited-network-only-voice-bundle-voucher-code-7-days-prepaid-only-10967774EA

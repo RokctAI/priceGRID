@@ -18,7 +18,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6006986011225
 
 ## Images
-- images/vodacom-175mb-anytime-data-bundle-voucher-code-7-days_0.jpg
+- images/vodacom-175mb-anytime-data-bundle-voucher-code-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-175mb-anytime-data-bundle-voucher-code-7-days-10932898EA

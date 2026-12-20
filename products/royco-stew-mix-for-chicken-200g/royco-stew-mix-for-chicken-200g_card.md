@@ -1,7 +1,7 @@
 # Royco Stew Mix For Chicken 200g
 
 ## Price
-- **Current Price**: R18.99
+- **Current Price**: R0
 
 ## Description
 Effortlessly transform your chicken dishes with Royco Stew Mix. This 200g blend delivers rich, heart-warming thickness and extra flavour, perfect for exquisite stews, Sishebo, and sauces that delight every palate.

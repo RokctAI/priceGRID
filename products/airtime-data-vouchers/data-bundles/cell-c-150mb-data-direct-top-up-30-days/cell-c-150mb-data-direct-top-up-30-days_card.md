@@ -16,7 +16,7 @@ Enjoy effortless connectivity with instant delivery. All data is valid for the s
 - **Barcode**: 6003678304603
 
 ## Images
-- images/cell-c-150mb-data-direct-top-up-30-days_0.jpg
+- images/cell-c-150mb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-150mb-data-direct-top-up-30-days-10970945EA

@@ -22,7 +22,7 @@ This voucher may only be redeemed with 1Voucher's participating redemption partn
 - **Barcode**: 6003678187350
 
 ## Images
-- images/1voucher-r200-prepaid-digital-voucher-code-south-africa_0.jpg
+- images/1voucher-r200-prepaid-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/1voucher-r200-prepaid-digital-voucher-code-south-africa-10961843EA

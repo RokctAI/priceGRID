@@ -1,7 +1,7 @@
 # Ritebrand Baked Beans in Tomato Sauce 410g
 
 ## Price
-- **Current Price**: R9.99
+- **Current Price**: R12.99
 
 ## Description
 Savour hearty, plump baked beans bathed in a rich, tangy tomato sauce. This 410g can offers a delicious, affordable staple for any meal, from a full English breakfast to speedy suppers. Enjoy quality for less.

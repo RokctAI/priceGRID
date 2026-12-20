@@ -1,7 +1,7 @@
 # Easy Crispy Seafood Coating Mix 200g
 
 ## Price
-- **Current Price**: R12.00
+- **Current Price**: R0
 
 ## Description
 Achieve restaurant-quality crunch effortlessly! Our Easy Crispy Seafood Coating Mix 200g perfectly seasons and coats fish, calamari, and prawns for a deliciously golden, crispy finish every time.

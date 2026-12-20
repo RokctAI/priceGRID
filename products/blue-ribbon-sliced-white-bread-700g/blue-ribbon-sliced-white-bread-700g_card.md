@@ -1,7 +1,7 @@
 # Blue Ribbon Sliced White Bread 700g
 
 ## Price
-- **Current Price**: R19.99
+- **Current Price**: R0
 
 ## Description
 Consistently delivering the taste and quality you expect, Blue Ribbon Sliced White Bread is a versatile and delicious option for any meal, that's a source of vitamin D. Perfect for family meals or gatherings, its soft texture and even slices make it ideal for sandwiches, toast, or as a side dish.

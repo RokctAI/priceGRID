@@ -1,7 +1,7 @@
 # Standard Brown Bread 600g
 
 ## Price
-- **Current Price**: R5.00
+- **Current Price**: R5
 
 ## Description
 Our bakery offers bread, rolls, French loaves and so much more, these fresh bakes are made with the finest ingredients and are of the highest quality.

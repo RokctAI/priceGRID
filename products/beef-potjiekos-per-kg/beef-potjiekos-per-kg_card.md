@@ -1,7 +1,7 @@
 # Beef Potjiekos Per kg
 
 ## Price
-- **Current Price**: R99.99
+- **Current Price**: R109.99
 
 ## Description
 Choose from our wide selection of premium grade beef potjiekos pieces. Our tender beef cuts are expertly sourced to provide you with the finest quality beef pieces for you to enjoy in any potjiekos pot.

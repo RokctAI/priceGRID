@@ -12,7 +12,7 @@ Stay connected with our direct top up prepaid voice vouchers. This product allow
 - **Barcode**: 6003678305273
 
 ## Images
-- images/telkom-100-minutes-all-net-voice-bundle-direct-top-up-30-days_0.jpg
+- images/telkom-100-minutes-all-net-voice-bundle-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-100-minutes-all-net-voice-bundle-direct-top-up-30-days-10971909EA

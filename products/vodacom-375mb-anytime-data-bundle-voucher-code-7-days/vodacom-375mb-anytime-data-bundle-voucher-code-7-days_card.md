@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers. This product allows 
 - **Barcode**: 6006986011232
 
 ## Images
-- images/vodacom-375mb-anytime-data-bundle-voucher-code-7-days_0.jpg
+- images/vodacom-375mb-anytime-data-bundle-voucher-code-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-375mb-anytime-data-bundle-voucher-code-7-days-10932899EA

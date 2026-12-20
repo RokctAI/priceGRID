@@ -1,7 +1,7 @@
 # Knorr Balsamic &amp; Pineapple Salad Dressing 340ml
 
 ## Price
-- **Current Price**: R11.00
+- **Current Price**: R0
 
 ## Description
 Transform your meals with Knorr's vibrant Balsamic & Pineapple Dressing. This sweet and spicy vinaigrette, infused with real pineapple, honey, and black pepper, perfects salads, marinades, and dips with irresistible flavour.

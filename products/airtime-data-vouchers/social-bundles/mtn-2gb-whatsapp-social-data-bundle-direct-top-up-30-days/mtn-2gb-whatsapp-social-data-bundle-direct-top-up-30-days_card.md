@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678040587
 
 ## Images
-- images/mtn-2gb-whatsapp-social-data-bundle-direct-top-up-30-days_0.jpg
+- images/mtn-2gb-whatsapp-social-data-bundle-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-2gb-whatsapp-social-data-bundle-direct-top-up-30-days-10936582EA

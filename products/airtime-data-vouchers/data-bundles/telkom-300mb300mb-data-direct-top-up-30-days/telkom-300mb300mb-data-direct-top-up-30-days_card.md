@@ -12,7 +12,7 @@ The Telkom 300MB+300MB Data Direct Top-up (30 Days) is a fast, secure and reliab
 - **Barcode**: 6003678039628
 
 ## Images
-- images/telkom-300mb300mb-data-direct-top-up-30-days_0.jpg
+- images/telkom-300mb300mb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-300mb-300mb-data-direct-top-up-30-days-10936460EA

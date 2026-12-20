@@ -22,7 +22,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6001224231281
 
 ## Images
-- images/telkom-75gb75gb-day-night-lte-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/telkom-75gb75gb-day-night-lte-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-7-5gb-7-5gb-day-night-lte-data-voucher-code-30-days-prepaid-only-10767762EA

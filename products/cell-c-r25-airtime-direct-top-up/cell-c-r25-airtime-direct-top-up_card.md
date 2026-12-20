@@ -12,7 +12,7 @@ The Cell C R25 Airtime Direct Top-Up offers a quick, secure and hassle-free way 
 - **Barcode**: 6003678189620
 
 ## Images
-- images/cell-c-r25-airtime-direct-top-up_0.jpg
+- images/cell-c-r25-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r25-airtime-direct-top-up-10962296EA

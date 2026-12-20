@@ -28,7 +28,7 @@ For prepaid customers only
 - **Barcode**: 6003678279932
 
 ## Images
-- images/telkom-25gb25gb-day-night-data-direct-top-up-30-days-prepaid-only_0.jpg
+- images/telkom-25gb25gb-day-night-data-direct-top-up-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-2-5gb-2-5gb-day-night-data-direct-top-up-30-days-prepaid-only-10971878EA

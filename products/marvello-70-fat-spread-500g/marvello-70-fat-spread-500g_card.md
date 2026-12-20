@@ -1,8 +1,7 @@
 # Marvello 70% Fat Spread 500g
 
 ## Price
-- **Current Price**: R24.99 (WITH CARD)
-- **Was**: R29.99
+- **Current Price**: R0
 
 ## Description
 Enjoy the rich, creamy texture of Marvello 70% Fat Spread, a delicious and versatile spread perfect for baking, cooking, and everyday use. With 70% fat content, it delivers a buttery taste and smooth consistency, making it ideal for a variety of culinary applications.

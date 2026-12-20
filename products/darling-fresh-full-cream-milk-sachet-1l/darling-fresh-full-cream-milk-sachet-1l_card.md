@@ -1,7 +1,7 @@
 # Darling Fresh Full Cream Milk Sachet 1L
 
 ## Price
-- **Current Price**: R15.99
+- **Current Price**: R0
 
 ## Description
 For all your morning cereal bowls to your cup of coffee and milk for fulfilling treat.

@@ -24,7 +24,7 @@ Perfect for calls, SMS, and data purchases on prepaid Vodacom SIM cards.
 - **Barcode**: 6003678334785
 
 ## Images
-- images/vodacom-60-minutes-on-net-voice-bundle-data-direct-top-up-1-day_0.jpg
+- images/vodacom-60-minutes-on-net-voice-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-60-minutes-on-net-voice-bundle-data-direct-top-up-1-day-10975793EA

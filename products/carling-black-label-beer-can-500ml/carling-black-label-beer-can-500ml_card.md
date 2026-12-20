@@ -1,7 +1,7 @@
 # Carling Black Label Beer Can 500ml
 
 ## Price
-- **Current Price**: R21.99 (WITH CARD)
+- **Current Price**: R21.99
 
 ## Description
 Enjoy a serving of this pale golden beer featuring a rich aroma and a full-flavour profile. It offers a crisp, refreshing taste with plenty of carbonation and a smooth finish that lingers. Ideal for casual settings or as a refreshing reward, this beer enhances relaxation and social gatherings with its satisfying and well-rounded flavour.

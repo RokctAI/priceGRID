@@ -16,7 +16,7 @@ Enjoy uninterrupted viewing with instant delivery. All data is valid for the sta
 - **Barcode**: 6003678304740
 
 ## Images
-- images/cell-c-25gb-youtube-social-bundle-data-direct-top-up-30-days_0.jpg
+- images/cell-c-25gb-youtube-social-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-2-5gb-youtube-social-bundle-data-direct-top-up-30-days-10971044EA

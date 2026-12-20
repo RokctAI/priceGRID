@@ -20,7 +20,7 @@ Ideal for chatting, staying connected on WhatsApp, and making voice calls.
 - **Barcode**: 6003678228220
 
 ## Images
-- images/telkom-unlimited-whatsapp-20-minutes-voice-bundle-voucher-code-7-days-prepaid-only_0.jpg
+- images/telkom-unlimited-whatsapp-20-minutes-voice-bundle-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-unlimited-whatsapp-20-minutes-voice-bundle-voucher-code-7-days-prepaid-only-10967780EA

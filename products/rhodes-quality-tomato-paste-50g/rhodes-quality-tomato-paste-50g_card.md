@@ -1,7 +1,7 @@
 # Rhodes Quality Tomato Paste 50g
 
 ## Price
-- **Current Price**: R6.99
+- **Current Price**: R7.99
 
 ## Description
 Rhodes Quality Tomato Paste is made from locally sourced tomatoes, offering a rich, concentrated flavour ideal for sauces, soups, and stews. Plus, it's naturally fat-free, high in fibre, and very low in sodium.

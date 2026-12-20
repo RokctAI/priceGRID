@@ -16,7 +16,7 @@ Enjoy uninterrupted browsing with instant delivery. All data is valid for the st
 - **Barcode**: 6003678304764
 
 ## Images
-- images/cell-c-1gb-tik-tok-social-bundle-data-direct-top-up-7-days_0.jpg
+- images/cell-c-1gb-tik-tok-social-bundle-data-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-tik-tok-social-bundle-data-direct-top-up-7-days-10971051EA

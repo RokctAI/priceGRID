@@ -1,8 +1,7 @@
 # Telkom 3GB+3GB Day & Night LTE Data Voucher Code (14 Days) - Prepaid Only
 
 ## Price
-- **Current Price**: R45
-- **On Promotion**: yes
+- **Current Price**: R49
 
 ## Description
 Get 3GB+3GB Day & Night LTE Data valid for 14 days on Telkom prepaid.
@@ -23,7 +22,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6001224231618
 
 ## Images
-- images/telkom-3gb3gb-day-night-lte-data-voucher-code-14-days-prepaid-only_0.jpg
+- images/telkom-3gb3gb-day-night-lte-data-voucher-code-14-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-3gb-3gb-day-night-lte-data-voucher-code-14-days-prepaid-only-10767763EA

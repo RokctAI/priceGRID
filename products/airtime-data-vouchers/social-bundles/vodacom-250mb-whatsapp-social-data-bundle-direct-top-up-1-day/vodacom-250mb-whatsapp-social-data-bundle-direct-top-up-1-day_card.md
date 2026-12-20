@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678039840
 
 ## Images
-- images/vodacom-250mb-whatsapp-social-data-bundle-direct-top-up-1-day_0.jpg
+- images/vodacom-250mb-whatsapp-social-data-bundle-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-250mb-whatsapp-social-data-bundle-direct-top-up-1-day-10936484EA

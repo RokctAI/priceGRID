@@ -1,7 +1,7 @@
 # Onions 1kg
 
 ## Price
-- **Current Price**: R19.99
+- **Current Price**: R24.99
 
 ## Description
 Fresh fruit and vegetables sourced when needed to ensure a wider variety and continuity of traditionally seasonal fresh produce for you to enjoy.

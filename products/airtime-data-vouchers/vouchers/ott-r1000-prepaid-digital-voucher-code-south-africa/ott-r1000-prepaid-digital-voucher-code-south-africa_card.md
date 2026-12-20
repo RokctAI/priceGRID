@@ -22,7 +22,7 @@ This voucher may only be redeemed with OTT Voucher's participating merchants and
 - **Barcode**: 6003678187404
 
 ## Images
-- images/ott-r1000-prepaid-digital-voucher-code-south-africa_0.jpg
+- images/ott-r1000-prepaid-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/ott-r1000-prepaid-digital-voucher-code-south-africa-10961848EA

@@ -22,7 +22,7 @@ By redeeming this gift card, you accept the following terms and conditions: This
 - **Barcode**: 6003678243711
 
 ## Images
-- images/uber-rider-eats-r150-digital-voucher-code-south-africa_0.jpg
+- images/uber-rider-eats-r150-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/uber-rider-eats-r150-digital-voucher-code-south-africa-10968861EA

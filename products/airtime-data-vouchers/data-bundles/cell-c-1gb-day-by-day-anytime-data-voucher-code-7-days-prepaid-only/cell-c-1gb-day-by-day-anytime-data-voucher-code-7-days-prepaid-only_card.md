@@ -20,7 +20,7 @@ Ideal for daily browsing, social media and light streaming.
 - **Barcode**: 6009544411123
 
 ## Images
-- images/cell-c-1gb-day-by-day-anytime-data-voucher-code-7-days-prepaid-only_0.jpg
+- images/cell-c-1gb-day-by-day-anytime-data-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-day-by-day-anytime-data-voucher-code-7-days-prepaid-only-10788668EA

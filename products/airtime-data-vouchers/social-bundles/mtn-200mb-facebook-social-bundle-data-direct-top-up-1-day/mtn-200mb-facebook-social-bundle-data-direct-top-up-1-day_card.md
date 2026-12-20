@@ -16,7 +16,7 @@ Enjoy instant connectivity with no hidden fees or additional charges associated 
 - **Barcode**: 6003678305013
 
 ## Images
-- images/mtn-200mb-facebook-social-bundle-data-direct-top-up-1-day_0.jpg
+- images/mtn-200mb-facebook-social-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-200mb-facebook-social-bundle-data-direct-top-up-1-day-10971872EA

@@ -20,7 +20,7 @@ Voice bundle idea for calls.
 - **Barcode**: 6006986011638
 
 ## Images
-- images/vodacom-60-minutes-only-network-voice-bundle-data-voucher-code-1-day_0.jpg
+- images/vodacom-60-minutes-only-network-voice-bundle-data-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-60-minutes-only-network-voice-bundle-data-voucher-code-1-day-10974619EA

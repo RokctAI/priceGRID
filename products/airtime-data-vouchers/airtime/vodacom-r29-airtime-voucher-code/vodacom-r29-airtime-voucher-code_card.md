@@ -2,6 +2,7 @@
 
 ## Price
 - **Current Price**: R29
+- **On Promotion**: yes
 
 ## Description
 The Vodacom R29 Airtime Voucher Pin On Receipt provides a quick, secure and flexible way to purchase prepaid airtime. Once your order is completed, a unique voucher PIN is issued directly on your receipt, allowing you to redeem your airtime easily via a network-specific USSD code or through the official Vodacom mobile app.
@@ -16,7 +17,7 @@ Enjoy a seamless redemption experience and instant connectivity. All airtime is 
 - **Barcode**: 6003678192903
 
 ## Images
-- images/vodacom-r29-airtime-voucher-code_0.jpg
+- images/vodacom-r29-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r29-airtime-voucher-code-10962839EA

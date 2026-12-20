@@ -1,7 +1,7 @@
 # Ritebrand Frozen Straight Cut Potato Chips 1kg
 
 ## Price
-- **Current Price**: R39.99
+- **Current Price**: R46.99
 
 ## Description
 Enhance meals with Ritebrand Frozen Straight Cut Potato Chips. Perfectly suited for baking, frying, or air-frying, they deliver a delicious, hassle-free side dish to elevate any meal.

@@ -1,8 +1,7 @@
 # Spekko Long Grain Parboiled White Rice 2kg
 
 ## Price
-- **Current Price**: R29.99 (WITH CARD)
-- **Was**: R42.99
+- **Current Price**: R45.99
 
 ## Description
 Spekko Long Grain Parboiled White Rice features 100% Thai grains that cook up fluffy, separate and white every time. The parboiling process preserves nutrients and prevents sticking, making it ideal for curries, stir-fries and salads.

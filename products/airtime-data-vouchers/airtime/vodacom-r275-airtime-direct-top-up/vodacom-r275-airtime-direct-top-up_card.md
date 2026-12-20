@@ -16,7 +16,7 @@ Enjoy instant delivery straight to your device and seamless connectivity wheneve
 - **Barcode**: 6003678181273
 
 ## Images
-- images/vodacom-r275-airtime-direct-top-up_0.jpg
+- images/vodacom-r275-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r275-airtime-direct-top-up-10962273EA

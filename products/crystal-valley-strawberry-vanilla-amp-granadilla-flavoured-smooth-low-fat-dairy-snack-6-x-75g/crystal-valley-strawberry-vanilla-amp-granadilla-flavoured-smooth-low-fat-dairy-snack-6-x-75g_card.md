@@ -1,7 +1,7 @@
 # Crystal Valley Strawberry, Vanilla &amp; Granadilla Flavoured Smooth Low Fat Dairy Snack 6 x 75g
 
 ## Price
-- **Current Price**: R12.99
+- **Current Price**: R0
 
 ## Description
 Savour the smooth, low-fat delight of Crystal Valley's Strawberry, Vanilla & Granadilla dairy snack. This 6-pack offers a trio of vibrant fruit flavours, perfect for a guilt-free treat or on-the-go refreshment.

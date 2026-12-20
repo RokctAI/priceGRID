@@ -12,7 +12,7 @@ Stay connected with our direct top up prepaid voice vouchers. This product allow
 - **Barcode**: 6003678304979
 
 ## Images
-- images/mtn-600-minutes-all-net-voice-bundle-direct-top-up-7-days_0.jpg
+- images/mtn-600-minutes-all-net-voice-bundle-direct-top-up-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-600-minutes-all-net-voice-bundle-direct-top-up-7-days-10971868EA

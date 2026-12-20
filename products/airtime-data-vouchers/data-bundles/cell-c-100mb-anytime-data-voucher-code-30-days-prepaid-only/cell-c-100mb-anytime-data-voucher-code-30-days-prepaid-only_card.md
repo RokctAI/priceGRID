@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6009544411543
 
 ## Images
-- images/cell-c-100mb-anytime-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-100mb-anytime-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-100mb-anytime-data-voucher-code-30-days-prepaid-only-10794831EA

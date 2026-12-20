@@ -1,7 +1,7 @@
 # Darling Amasi Maas Bottle 2L
 
 ## Price
-- **Current Price**: R37.99
+- **Current Price**: R0
 
 ## Description
 Relish the authentic taste of South Africa with Darling Amasi Maas. This 2L bottle of traditionally cultured buttermilk offers a rich, smooth, and uniquely local flavour, perfect for enjoying as a refreshing drink or in your favourite recipes.

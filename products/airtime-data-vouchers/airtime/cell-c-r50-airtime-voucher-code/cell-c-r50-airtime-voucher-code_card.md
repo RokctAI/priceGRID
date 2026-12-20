@@ -18,7 +18,7 @@ Ideal for calls, SMS, and data purchases.
 - **Barcode**: 6003678193108
 
 ## Images
-- images/cell-c-r50-airtime-voucher-code_0.jpg
+- images/cell-c-r50-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r50-airtime-voucher-code-10962859EA

@@ -1,7 +1,7 @@
 # Robertsons Indian Spicy Lentil Dhal Cook-In-Sauce 48g
 
 ## Price
-- **Current Price**: R10.00
+- **Current Price**: R0
 
 ## Description
 Bring the spicy aromas and enticing flavours of India together in a tasty lentil dhal dish when you keep this dry cook-in-sauce in the pantry. It includes yellow lentils and delicious spices and is quick and easy to prepare.

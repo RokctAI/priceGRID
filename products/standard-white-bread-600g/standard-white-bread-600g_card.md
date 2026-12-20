@@ -1,7 +1,7 @@
 # Standard White Bread 600g
 
 ## Price
-- **Current Price**: R8.99
+- **Current Price**: R11.99
 
 ## Description
 Our bakery offers bread, rolls, French loaves and so much more, these fresh bakes are made with the finest ingredients and are of the highest quality.

@@ -18,7 +18,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6006986011287
 
 ## Images
-- images/vodacom-120mb-anytime-data-voucher-code-30-days_0.jpg
+- images/vodacom-120mb-anytime-data-voucher-code-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-120mb-anytime-data-voucher-code-30-days-10932901EA

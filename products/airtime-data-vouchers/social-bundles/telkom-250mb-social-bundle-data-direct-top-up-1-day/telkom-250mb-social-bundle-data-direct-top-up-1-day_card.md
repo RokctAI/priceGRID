@@ -16,7 +16,7 @@ Enjoy instant delivery directly to your device and a seamless top-up experience.
 - **Barcode**: 6003678039963
 
 ## Images
-- images/telkom-250mb-social-bundle-data-direct-top-up-1-day_0.jpg
+- images/telkom-250mb-social-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-250mb-social-bundle-data-direct-top-up-1-day-10936494EA

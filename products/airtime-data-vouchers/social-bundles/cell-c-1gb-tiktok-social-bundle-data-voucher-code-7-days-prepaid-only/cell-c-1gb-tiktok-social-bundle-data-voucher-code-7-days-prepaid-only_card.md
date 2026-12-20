@@ -20,7 +20,7 @@ Ideal for watching, creating, and sharing videos on TikTok.
 - **Barcode**: 6009544415312
 
 ## Images
-- images/cell-c-1gb-tiktok-social-bundle-data-voucher-code-7-days-prepaid-only_0.jpg
+- images/cell-c-1gb-tiktok-social-bundle-data-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-tiktok-social-bundle-data-voucher-code-7-days-prepaid-only-10973024EA

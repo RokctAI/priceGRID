@@ -1,7 +1,7 @@
 # Ritebrand Medium Grain Parboiled White Rice 2kg
 
 ## Price
-- **Current Price**: R26.99
+- **Current Price**: R28.99
 
 ## Description
 Parboiled white rice that is tasty and filling. This medium grain rice raises faster for a fluffier rice.

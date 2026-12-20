@@ -1,7 +1,7 @@
 # Golden Yolk Medium Eggs 18 Pack
 
 ## Price
-- **Current Price**: R39.99
+- **Current Price**: R0
 
 ## Description
 Golden Yolk Eggs boast rich, golden yolks and packaged in a recyclable carton for protection and freshness. Ideal for various cooking and baking needs.

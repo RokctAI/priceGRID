@@ -16,7 +16,7 @@ Enjoy seamless connectivity with instant delivery straight to your device. All a
 - **Barcode**: 6003678189507
 
 ## Images
-- images/mtn-r15-airtime-direct-top-up_0.jpg
+- images/mtn-r15-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-r15-airtime-direct-top-up-10962276EA

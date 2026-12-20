@@ -16,7 +16,7 @@ Enjoy seamless connectivity with instant delivery straight to your device. All a
 - **Barcode**: 6003678181266
 
 ## Images
-- images/vodacom-r110-airtime-direct-top-up_0.jpg
+- images/vodacom-r110-airtime-direct-top-up_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r110-airtime-direct-top-up-10962272EA

@@ -22,7 +22,7 @@ Valid only towards the Netflix service via Netflix account (18+ or age of majori
 - **Barcode**: 6003678319164
 
 ## Images
-- images/netflix-r850-digital-voucher-code-south-africa_0.jpg
+- images/netflix-r850-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/netflix-r850-digital-voucher-code-south-africa-10975936EA

@@ -12,7 +12,7 @@ The Cell C R25 Airtime Voucher Pin on Receipt offers a quick, secure and flexibl
 - **Barcode**: 6003678193085
 
 ## Images
-- images/cell-c-r25-airtime-voucher-code_0.jpg
+- images/cell-c-r25-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-r25-airtime-voucher-code-10962857EA

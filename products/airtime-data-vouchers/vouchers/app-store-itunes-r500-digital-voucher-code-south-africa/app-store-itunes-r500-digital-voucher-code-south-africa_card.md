@@ -22,7 +22,7 @@ Beware of gift card scams. Do not share your code. Valid only on purchases made 
 - **Barcode**: 6003678193559
 
 ## Images
-- images/app-store-itunes-r500-digital-voucher-code-south-africa_0.jpg
+- images/app-store-itunes-r500-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/app-store-itunes-r500-digital-voucher-code-south-africa-10962955EA

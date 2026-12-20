@@ -12,7 +12,7 @@ The Telkom 2GB Social Bundle Data Direct Top-Up (30 Days) offers a quick, secure
 - **Barcode**: 6003678040006
 
 ## Images
-- images/telkom-2gb-social-bundle-data-direct-top-up-30-days_0.jpg
+- images/telkom-2gb-social-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-2gb-social-bundle-data-direct-top-up-30-days-10936512EA

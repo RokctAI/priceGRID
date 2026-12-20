@@ -16,7 +16,7 @@ Enjoy a seamless redemption experience and instant connectivity. All airtime is 
 - **Barcode**: 6003678193207
 
 ## Images
-- images/telkom-r100-airtime-voucher-code_0.jpg
+- images/telkom-r100-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-r100-airtime-voucher-code-10962872EA

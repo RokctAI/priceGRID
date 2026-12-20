@@ -1,7 +1,7 @@
 # Farmbest Fresh Chicken Breasts Per kg
 
 ## Price
-- **Current Price**: R49.99
+- **Current Price**: R0
 
 ## Description
 Freshly packed and ready to cook, chicken breasts are a healthy and versatile choice for numerous dishes. Preparing chicken breast is easy, and the results are amazing when you use these in your go-to recipes.

@@ -12,7 +12,7 @@ Stay connected with our direct top up prepaid data vouchers. This product allows
 - **Barcode**: 6003678304757
 
 ## Images
-- images/cell-c-250mb-tik-tok-social-bundle-data-direct-top-up-1-day_0.jpg
+- images/cell-c-250mb-tik-tok-social-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-250mb-tik-tok-social-bundle-data-direct-top-up-1-day-10971046EA

@@ -22,7 +22,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6001224714944
 
 ## Images
-- images/telkom-40gb40gb-day-night-lte-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/telkom-40gb40gb-day-night-lte-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-40gb-40gb-day-night-lte-data-voucher-code-30-days-prepaid-only-10723640EA

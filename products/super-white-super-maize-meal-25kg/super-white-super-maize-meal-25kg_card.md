@@ -1,7 +1,7 @@
 # Super White Super Maize Meal 2.5kg
 
 ## Price
-- **Current Price**: R32.99
+- **Current Price**: R34.99
 
 ## Description
 Enjoy the great taste and convenience of a super maize meal in minutes. It's a delicious choice that's a source of selenium, minerals and vitamins to provide sustained energy and keep you full and ready for your day.

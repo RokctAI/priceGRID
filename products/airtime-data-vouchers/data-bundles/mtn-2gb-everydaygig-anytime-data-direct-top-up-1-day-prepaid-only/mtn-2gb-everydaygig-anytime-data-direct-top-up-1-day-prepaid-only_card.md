@@ -26,7 +26,7 @@ For prepaid customers only
 - **Barcode**: 6001224252750
 
 ## Images
-- images/mtn-2gb-everydaygig-anytime-data-direct-top-up-1-day-prepaid-only_0.jpg
+- images/mtn-2gb-everydaygig-anytime-data-direct-top-up-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-2gb-everydaygig-anytime-data-direct-top-up-1-day-prepaid-only-10770734EA

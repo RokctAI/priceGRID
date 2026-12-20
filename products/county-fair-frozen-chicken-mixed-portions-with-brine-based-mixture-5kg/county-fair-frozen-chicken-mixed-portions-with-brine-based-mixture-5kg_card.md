@@ -1,8 +1,7 @@
 # County Fair Frozen Chicken Mixed Portions With Brine Based Mixture 5kg
 
 ## Price
-- **Current Price**: R209.99 (WITH CARD)
-- **Was**: R239.99
+- **Current Price**: R0
 
 ## Description
 Tender, juicy County Fair chicken portions, expertly brined for exquisite flavour. This 5kg pack, a South African favourite, offers versatile mixed cuts perfect for any delicious meal.

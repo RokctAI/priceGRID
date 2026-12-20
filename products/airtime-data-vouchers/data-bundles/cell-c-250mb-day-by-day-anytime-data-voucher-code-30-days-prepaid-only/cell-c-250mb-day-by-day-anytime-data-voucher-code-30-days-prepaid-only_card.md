@@ -20,7 +20,7 @@ Ideal for daily browsing, social media and light streaming.
 - **Barcode**: 6009544411130
 
 ## Images
-- images/cell-c-250mb-day-by-day-anytime-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/cell-c-250mb-day-by-day-anytime-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-250mb-day-by-day-anytime-data-voucher-code-30-days-prepaid-only-10788669EA

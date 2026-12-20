@@ -20,7 +20,7 @@ Ideal for calls.
 - **Barcode**: 6003678285353
 
 ## Images
-- images/mtn-120-minutes-all-net-voice-bundle-voucher-code-1-day-prepaid-only_0.jpg
+- images/mtn-120-minutes-all-net-voice-bundle-voucher-code-1-day-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-120-minutes-all-net-voice-bundle-voucher-code-1-day-prepaid-only-10970112EA

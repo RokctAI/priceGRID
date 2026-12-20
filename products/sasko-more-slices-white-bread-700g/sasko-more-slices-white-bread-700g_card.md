@@ -1,7 +1,7 @@
 # SASKO More Slices White Bread 700g
 
 ## Price
-- **Current Price**: R18.99
+- **Current Price**: R0
 
 ## Description
 This loaf offers more slices, making it ideal for families and gatherings. Each slice is high in energy, perfect for any meal. With its soft texture and mild flavour, this loaf suits various toppings, from sweet to savoury.

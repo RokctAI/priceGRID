@@ -12,7 +12,7 @@ The Telkom 150MB+150MB Data Direct Top-up (30 Days) offers a quick, secure and h
 - **Barcode**: 6003678039611
 
 ## Images
-- images/telkom-150mb150mb-data-direct-top-up-30-days_0.jpg
+- images/telkom-150mb150mb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-150mb-150mb-data-direct-top-up-30-days-10936458EA

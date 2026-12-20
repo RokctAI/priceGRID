@@ -20,7 +20,7 @@ Voice bundle ideal for calls.
 - **Barcode**: 6006986011652
 
 ## Images
-- images/vodacom-unlimited-minutes-all-net-voice-bundle-voucher-code-1-day_0.jpg
+- images/vodacom-unlimited-minutes-all-net-voice-bundle-voucher-code-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-unlimited-minutes-all-net-voice-bundle-voucher-code-1-day-10974620EA

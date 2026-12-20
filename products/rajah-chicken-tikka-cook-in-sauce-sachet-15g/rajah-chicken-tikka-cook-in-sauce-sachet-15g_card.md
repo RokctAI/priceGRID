@@ -1,7 +1,7 @@
 # Rajah Chicken Tikka Cook-In-Sauce Sachet 15g
 
 ## Price
-- **Current Price**: R10.99
+- **Current Price**: R0
 
 ## Description
 Craft authentic Indian Chicken Tikka effortlessly with Rajah's 15g pure spice sachet. This vibrant blend instantly transforms four servings into a trendy, flavourful meal for family and friends.

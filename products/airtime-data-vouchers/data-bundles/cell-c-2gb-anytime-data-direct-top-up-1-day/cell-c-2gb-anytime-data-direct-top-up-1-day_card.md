@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6001224779905
 
 ## Images
-- images/cell-c-2gb-anytime-data-direct-top-up-1-day_0.jpg
+- images/cell-c-2gb-anytime-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-2gb-anytime-data-direct-top-up-1-day-10916440EA

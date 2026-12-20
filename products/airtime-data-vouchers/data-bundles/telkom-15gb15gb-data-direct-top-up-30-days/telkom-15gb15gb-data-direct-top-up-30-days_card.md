@@ -12,7 +12,7 @@ The Telkom 1.5GB+1.5GB Data Direct Top-up (30 Days) offers a quick, secure and h
 - **Barcode**: 6003678039673
 
 ## Images
-- images/telkom-15gb15gb-data-direct-top-up-30-days_0.jpg
+- images/telkom-15gb15gb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-1-5gb-1-5gb-data-direct-top-up-30-days-10936478EA

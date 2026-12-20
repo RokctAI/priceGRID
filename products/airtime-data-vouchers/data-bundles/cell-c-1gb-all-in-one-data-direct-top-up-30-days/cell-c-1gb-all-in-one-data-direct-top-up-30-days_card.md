@@ -12,7 +12,7 @@ The Cell C 1GB All In One Data Direct Top-Up (30 Days) provides a quick, secure 
 - **Barcode**: 6003678304658
 
 ## Images
-- images/cell-c-1gb-all-in-one-data-direct-top-up-30-days_0.jpg
+- images/cell-c-1gb-all-in-one-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-all-in-one-data-direct-top-up-30-days-10970960EA

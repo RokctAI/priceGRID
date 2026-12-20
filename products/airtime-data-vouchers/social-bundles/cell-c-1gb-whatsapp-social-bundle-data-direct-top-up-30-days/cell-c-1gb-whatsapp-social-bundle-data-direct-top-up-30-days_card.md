@@ -24,7 +24,7 @@ Perfect for calls, SMS, and data purchases on prepaid Cell C SIM cards.
 - **Barcode**: 6003678039475
 
 ## Images
-- images/cell-c-1gb-whatsapp-social-bundle-data-direct-top-up-30-days_0.jpg
+- images/cell-c-1gb-whatsapp-social-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-whatsapp-social-bundle-data-direct-top-up-30-days-10936454EA

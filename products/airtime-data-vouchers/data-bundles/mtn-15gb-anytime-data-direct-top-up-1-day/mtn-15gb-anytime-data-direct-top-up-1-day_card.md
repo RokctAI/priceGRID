@@ -12,7 +12,7 @@ Stay connected with our Direct Top-Up prepaid data vouchers. This product allows
 - **Barcode**: 6003678040211
 
 ## Images
-- images/mtn-15gb-anytime-data-direct-top-up-1-day_0.jpg
+- images/mtn-15gb-anytime-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-1-5gb-anytime-data-direct-top-up-1-day-10936541EA

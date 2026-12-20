@@ -1,7 +1,7 @@
 # Brown Bread 600g
 
 ## Price
-- **Current Price**: R11.99
+- **Current Price**: R0
 
 ## Description
 Bakery's Brown Bread offers is perfect for sandwiches or snacks. Enjoy its rich flavour and satisfying texture, whether toasted or fresh. Ideal for various toppings, from butter and jam to avocado and smoked salmon.

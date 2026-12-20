@@ -28,7 +28,7 @@ For prepaid customers only
 - **Barcode**: 6003678317573
 
 ## Images
-- images/vodacom-2gb2gb-day-night-data-direct-top-up-14-days-prepaid-only_0.jpg
+- images/vodacom-2gb2gb-day-night-data-direct-top-up-14-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-2gb-2gb-day-night-data-direct-top-up-14-days-prepaid-only-10973599EA

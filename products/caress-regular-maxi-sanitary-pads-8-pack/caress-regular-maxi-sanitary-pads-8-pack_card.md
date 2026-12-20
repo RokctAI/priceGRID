@@ -1,7 +1,7 @@
 # Caress Regular Maxi Sanitary Pads 8 Pack
 
 ## Price
-- **Current Price**: R5.00
+- **Current Price**: R5
 
 ## Description
 Caress Regular Maxi Sanitary Pads have an absorbent core with anti-leak channels.

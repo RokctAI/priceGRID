@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers. This product allows 
 - **Barcode**: 6001224985757
 
 ## Images
-- images/mtn-250mb-anytime-data-voucher-code-7-days_0.jpg
+- images/mtn-250mb-anytime-data-voucher-code-7-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-250mb-anytime-data-voucher-code-7-days-10929231EA

@@ -20,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6003678033664
 
 ## Images
-- images/mtn-100gb100gb-day-night-data-voucher-code-30-days-prepaid-only_0.jpg
+- images/mtn-100gb100gb-day-night-data-voucher-code-30-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-100gb-100gb-day-night-data-voucher-code-30-days-prepaid-only-10936114EA

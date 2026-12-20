@@ -1,7 +1,7 @@
 # Blue Ribbon Toaster White Bread 700g
 
 ## Price
-- **Current Price**: R19.99
+- **Current Price**: R0
 
 ## Description
 Combining taste and convenience for everyday meals or gatherings, Blue Ribbon Toaster White Bread is a versatile, sliced white bread ideal for toasting, offering a crisp texture and mild flavour. Perfect for breakfast, lunch, or snacks, this loaf is ample for family sharing and is a source of vitamin D.

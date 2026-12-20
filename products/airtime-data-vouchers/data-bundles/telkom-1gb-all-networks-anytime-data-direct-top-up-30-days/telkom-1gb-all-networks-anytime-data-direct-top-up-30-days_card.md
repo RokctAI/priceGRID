@@ -24,7 +24,7 @@ Perfect for calls, SMS, and data purchases on prepaid Telkom SIM cards.
 - **Barcode**: 6001224339956
 
 ## Images
-- images/telkom-1gb-all-networks-anytime-data-direct-top-up-30-days_0.jpg
+- images/telkom-1gb-all-networks-anytime-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-1gb-all-networks-anytime-data-direct-top-up-30-days-10776498EA

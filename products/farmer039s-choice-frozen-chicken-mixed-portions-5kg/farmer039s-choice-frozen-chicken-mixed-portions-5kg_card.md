@@ -1,8 +1,7 @@
 # Farmer&#039;s Choice Frozen Chicken Mixed Portions 5kg
 
 ## Price
-- **Current Price**: R209.99 (WITH CARD)
-- **Was**: R239.99
+- **Current Price**: R239.99
 
 ## Description
 Create poultry dishes that everyone will be talking about. Frozen chicken mixed portions that are flavourful and well preserved.

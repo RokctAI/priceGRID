@@ -1,7 +1,7 @@
 # Nulaid Large Eggs 18 Pack
 
 ## Price
-- **Current Price**: R49.99
+- **Current Price**: R0
 
 ## Description
 Farm fresh graded shell eggs.

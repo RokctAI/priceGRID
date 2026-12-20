@@ -12,7 +12,7 @@ The Cell C 100MB Data Direct Top-Up (30 Days) provides a quick, secure and seaml
 - **Barcode**: 6003678284226
 
 ## Images
-- images/cell-c-100mb-data-direct-top-up-30-days_0.jpg
+- images/cell-c-100mb-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-100mb-data-direct-top-up-30-days-10969772EA

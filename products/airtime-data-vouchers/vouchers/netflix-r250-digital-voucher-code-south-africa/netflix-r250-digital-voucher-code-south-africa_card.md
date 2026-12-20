@@ -22,7 +22,7 @@ Valid only towards the Netflix service via Netflix account (18+ or age of majori
 - **Barcode**: 6003678238489
 
 ## Images
-- images/netflix-r250-digital-voucher-code-south-africa_0.jpg
+- images/netflix-r250-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/netflix-r250-digital-voucher-code-south-africa-10968847EA

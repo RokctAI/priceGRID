@@ -12,7 +12,7 @@ Stay connected with our Voucher Code prepaid data vouchers. This product allows 
 - **Barcode**: 6001224629071
 
 ## Images
-- images/mtn-420mb-anytime-data-voucher-code-30-days_0.jpg
+- images/mtn-420mb-anytime-data-voucher-code-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-420mb-anytime-data-voucher-code-30-days-10909581EA

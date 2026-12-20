@@ -1,8 +1,7 @@
 # MTN 3GB+3GB Day & Night Data Voucher Code (14 Days) - Prepaid Only
 
 ## Price
-- **Current Price**: R45
-- **On Promotion**: yes
+- **Current Price**: R49
 
 ## Description
 Get 3GB+3GB Day & Night Data valid for 14 days on MTN prepaid.
@@ -21,7 +20,7 @@ Ideal for browsing, social media and light streaming.
 - **Barcode**: 6003678018647
 
 ## Images
-- images/mtn-3gb3gb-day-night-data-voucher-code-14-days-prepaid-only_0.jpg
+- images/mtn-3gb3gb-day-night-data-voucher-code-14-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/mtn-3gb-3gb-day-night-data-voucher-code-14-days-prepaid-only-10932895EA

@@ -16,7 +16,7 @@ Enjoy a seamless redemption experience and instant connectivity. All airtime is 
 - **Barcode**: 6003678191784
 
 ## Images
-- images/vodacom-r10-airtime-voucher-code_0.jpg
+- images/vodacom-r10-airtime-voucher-code_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/vodacom-r10-airtime-voucher-code-10962837EA

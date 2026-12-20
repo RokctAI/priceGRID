@@ -24,7 +24,7 @@ Perfect for calls, SMS, and data purchases on prepaid Telkom SIM cards.
 - **Barcode**: 6003678305280
 
 ## Images
-- images/telkom-200-minutes-voice-bundle-data-direct-top-up-30-days_0.jpg
+- images/telkom-200-minutes-voice-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-200-minutes-voice-bundle-data-direct-top-up-30-days-10971910EA

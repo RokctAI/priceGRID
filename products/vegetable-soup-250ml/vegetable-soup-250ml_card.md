@@ -1,7 +1,7 @@
 # Vegetable Soup 250ml
 
 ## Price
-- **Current Price**: R5.00
+- **Current Price**: R0
 
 ## Description
 Delicious and nutritious, Freshly made vegetable soup made with variety of vegetables for great flavour.

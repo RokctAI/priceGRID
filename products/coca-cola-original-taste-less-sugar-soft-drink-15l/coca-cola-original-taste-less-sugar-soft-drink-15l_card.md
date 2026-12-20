@@ -1,8 +1,7 @@
 # Coca-Cola Original Taste Less Sugar Soft Drink 1.5L
 
 ## Price
-- **Current Price**: R15.99 (WITH CARD)
-- **Was**: R21.99
+- **Current Price**: R21.99
 
 ## Description
 Coca-Cola Original Taste Less Sugar delivers the classic cola flavour you love with reduced sugar. Crisp, refreshing, and perfectly balanced, it’s a lighter way to enjoy timeless refreshment.

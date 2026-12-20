@@ -16,7 +16,7 @@ Enjoy uninterrupted connectivity with instant delivery. All data is valid for th
 - **Barcode**: 6003678305204
 
 ## Images
-- images/telkom-3gb-social-bundle-data-direct-top-up-30-days_0.jpg
+- images/telkom-3gb-social-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-3gb-social-bundle-data-direct-top-up-30-days-10971902EA

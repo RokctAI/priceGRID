@@ -1,7 +1,7 @@
 # Farmbest Fresh Chicken Braai Pack 5 Piece Per kg
 
 ## Price
-- **Current Price**: R59.99
+- **Current Price**: R0
 
 ## Description
 Savour the robust flavour of Farmbest Fresh Chicken Braai Pack. These 5 chunky, juicy portions per kg are primed for a perfect *braai*, ensuring tender, flavourful results every time.

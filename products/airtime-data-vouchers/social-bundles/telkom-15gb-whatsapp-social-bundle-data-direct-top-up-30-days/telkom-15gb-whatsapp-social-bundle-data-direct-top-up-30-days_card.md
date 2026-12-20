@@ -16,7 +16,7 @@ Enjoy the convenience of instant delivery and seamless connectivity. All bundle 
 - **Barcode**: 6003678039956
 
 ## Images
-- images/telkom-15gb-whatsapp-social-bundle-data-direct-top-up-30-days_0.jpg
+- images/telkom-15gb-whatsapp-social-bundle-data-direct-top-up-30-days_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/telkom-1-5gb-whatsapp-social-bundle-data-direct-top-up-30-days-10936493EA

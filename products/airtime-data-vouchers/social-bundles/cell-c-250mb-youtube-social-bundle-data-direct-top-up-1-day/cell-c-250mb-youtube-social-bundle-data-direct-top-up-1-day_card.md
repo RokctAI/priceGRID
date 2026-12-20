@@ -16,7 +16,7 @@ Enjoy instant connectivity with no hidden fees or additional charges associated 
 - **Barcode**: 6003678304726
 
 ## Images
-- images/cell-c-250mb-youtube-social-bundle-data-direct-top-up-1-day_0.jpg
+- images/cell-c-250mb-youtube-social-bundle-data-direct-top-up-1-day_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-250mb-youtube-social-bundle-data-direct-top-up-1-day-10971021EA

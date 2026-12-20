@@ -20,7 +20,7 @@ Ideal for staying connected and browsing on Facebook.
 - **Barcode**: 6009544415275
 
 ## Images
-- images/cell-c-1gb-facebook-social-bundle-data-voucher-code-7-days-prepaid-only_0.jpg
+- images/cell-c-1gb-facebook-social-bundle-data-voucher-code-7-days-prepaid-only_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/cell-c-1gb-facebook-social-bundle-data-voucher-code-7-days-prepaid-only-10973021EA

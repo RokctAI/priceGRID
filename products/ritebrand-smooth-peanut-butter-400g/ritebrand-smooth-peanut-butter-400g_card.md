@@ -1,8 +1,7 @@
 # Ritebrand Smooth Peanut Butter 400g
 
 ## Price
-- **Current Price**: R29.99 (WITH CARD)
-- **Was**: R39.99
+- **Current Price**: R37.99
 
 ## Description
 Ritebrand Smooth Peanut Butter is a creamy, nutty spread, perfect for enhancing sandwiches, toast, and smoothies. Its smooth texture makes it easy to spread and is ideal for adding depth to desserts like cookies and cakes.

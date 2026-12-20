@@ -1,7 +1,7 @@
 # Ritebrand Pilchards In Tomato Sauce Can 400g
 
 ## Price
-- **Current Price**: R22.99
+- **Current Price**: R0
 
 ## Description
 Pilchards that is perfect to use for a quick dish.

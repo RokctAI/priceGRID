@@ -22,7 +22,7 @@ This voucher may only be redeemed with Blu Voucher's participating redemption pa
 - **Barcode**: 6003678187497
 
 ## Images
-- images/blu-voucher-r200-prepaid-digital-voucher-code-south-africa_0.jpg
+- images/blu-voucher-r200-prepaid-digital-voucher-code-south-africa_500x500.jpg
 
 ## Meta
 - **Source**: https://www.shoprite.co.za/product/blu-voucher-r200-prepaid-digital-voucher-code-south-africa-10961866EA
